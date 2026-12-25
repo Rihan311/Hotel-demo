@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mountain Vista Resort | Luxury Stay</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">MOUNTAIN<span>VISTA</span></a>
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#booking" class="nav-btn">Book Now</a>
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tagline">WELCOME TO MOUNTAIN VISTA RESORT</p>
+    <h1>Escape To The<br><span>Mountains</span></h1>
+    <p>Experience luxury, peace and unforgettable mountain views.</p>
+    <a href="#rooms" class="primary-btn">Explore Rooms ↗</a>
+  </div>
+  <div class="hero-bottom">
+    <span>📍 Manali, Himachal Pradesh</span>
+    <span>Luxury • Nature • Comfort</span>
+  </div>
+</section>
+
+<section class="booking-strip" id="booking">
+  <div>
+    <label>CHECK IN</label>
+    <input type="date" id="checkin">
+  </div>
+  <div>
+    <label>CHECK OUT</label>
+    <input type="date" id="checkout">
+  </div>
+  <div>
+    <label>GUESTS</label>
+    <select id="guests">
+      <option>1 Guest</option>
+      <option selected>2 Guests</option>
+      <option>3 Guests</option>
+      <option>4 Guests</option>
+      <option>5 Guests</option>
+    </select>
+  </div>
+  <button onclick="checkAvailability()">Check Availability</button>
+</section>
+
+<section class="section intro" id="about">
+  <p class="small-title">DISCOVER THE EXPERIENCE</p>
+  <h2>A Beautiful Stay<br>In The Heart Of Nature</h2>
+  <p class="description">
+    Welcome to Mountain Vista Resort, where luxury meets nature.
+    Enjoy beautiful mountain views, comfortable rooms, delicious food
+    and warm hospitality.
+  </p>
+</section>
+
+<section class="section rooms" id="rooms">
+  <div class="section-heading">
+    <div>
+      <p class="small-title">OUR ACCOMMODATION</p>
+      <h2>Explore Our Rooms</h2>
+    </div>
+    <p>Comfortable spaces designed for your perfect getaway.</p>
+  </div>
+
+  <div class="room-grid">
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Deluxe room">
+      <div class="room-info">
+        <h3>Deluxe Mountain Room</h3>
+        <p>Beautiful views and modern comfort.</p>
+        <div class="room-price">₹2,999 <small>/ night</small></div>
+        <button onclick="bookRoom('Deluxe Mountain Room')">Book This Room ↗</button>
+      </div>
+    </div>
+
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900" alt="Luxury room">
+      <div class="room-info">
+        <h3>Luxury Suite</h3>
+        <p>Spacious interiors for a luxury stay.</p>
+        <div class="room-price">₹4,499 <small>/ night</small></div>
+        <button onclick="bookRoom('Luxury Suite')">Book This Room ↗</button>
+      </div>
+    </div>
+
+    <div class="room-card">
+      <img src="https://images.unsplash.com/photo-1615571022219-eb45cf7faa3d?w=900" alt="Premium room">
+      <div class="room-info">
+        <h3>Premium Valley View</h3>
+        <p>Wake up to breathtaking valley views.</p>
+        <div class="room-price">₹5,999 <small>/ night</small></div>
+        <button onclick="bookRoom('Premium Valley View')">Book This Room ↗</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="banner">
+  <div>
+    <p class="small-title">YOUR MOUNTAIN GETAWAY</p>
+    <h2>Make Memories<br>That Last Forever</h2>
+    <a href="#booking" class="primary-btn">Plan Your Stay ↗</a>
+  </div>
+</section>
+
+<section class="section gallery" id="gallery">
+  <p class="small-title">VISUAL JOURNEY</p>
+  <h2>Explore The Beauty</h2>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900" alt="Mountains">
+    <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=900" alt="Wooden cottage">
+    <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=900" alt="Nature stay">
+    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountain landscape">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <p class="small-title">GET IN TOUCH</p>
+  <h2>Ready For Your Next Escape?</h2>
+  <p>Contact us today and plan your perfect mountain holiday.</p>
+  <a href="#" onclick="contactHotel(); return false;" class="primary-btn">Contact On WhatsApp ↗</a>
+</section>
+
+<footer>
+  <h3>MOUNTAIN VISTA RESORT</h3>
+  <p>Manali, Himachal Pradesh, India</p>
+  <p>© 2026 Mountain Vista Resort. Demo Website.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
